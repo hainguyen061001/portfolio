@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio cá nhân của Nguyễn Văn Hải - Frontend Developer chuyên nghiệp. Xem các dự án nổi bật, kỹ năng và kinh nghiệm làm việc.">
+  <title>Nguyễn Văn Hải | Frontend Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Background Ambient Glows -->
+  <div class="bg-glows">
+    <div class="glow-1"></div>
+    <div class="glow-2"></div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="nav-logo">
+        VANHAI.DEV<span class="logo-dot"></span>
+      </a>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Trang Chủ</a></li>
+        <li><a href="#about" class="nav-link">Giới Thiệu</a></li>
+        <li><a href="#skills" class="nav-link">Kỹ Năng</a></li>
+        <li><a href="#experience" class="nav-link">Kinh Nghiệm</a></li>
+        <li><a href="#projects" class="nav-link">Dự Án</a></li>
+        <li><a href="#contact" class="nav-link">Liên Hệ</a></li>
+        <li style="display: none;" class="mobile-only-btn"><a href="#contact" class="btn-contact-nav">Gửi Lời Nhắn</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+          <!-- Moon Icon (Dark Mode) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+          <!-- Sun Icon (Light Mode) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+        </button>
+        <a href="#contact" class="btn-contact-nav">Liên Hệ</a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>
+      </button>
+    </div>
+    <!-- Scroll Progress Indicator Bar -->
+    <div class="scroll-progress-container">
+      <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-tag">
+          <span class="hero-tag-dot"></span>
+          <span>Sẵn sàng cho các dự án mới</span>
+        </div>
+        <h1 class="hero-title">
+          Xin chào, tôi là
+          <span class="text-gradient-span">Nguyễn Văn Hải</span>
+          <span class="typed-text" data-roles='["Frontend Developer", "React/Next.js Expert", "UI/UX Developer"]'>Lập trình viên</span>
+        </h1>
+        <p class="hero-desc">
+          Tôi là Frontend Developer với 3 năm kinh nghiệm phát triển các ứng dụng web trực quan, có khả năng mở rộng tốt cho doanh nghiệp và các nền tảng quy mô lớn với hơn 15.000 người dùng.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary">
+            Xem dự án
+            <i data-lucide="arrow-right" style="width: 18px; height: 18px;"></i>
+          </a>
+          <a href="assets/cv/CV_FRONTEND_DEVELOPER_NGUYEN_VAN_HAI.pdf" class="btn-secondary" download="CV_FRONTEND_DEVELOPER_NGUYEN_VAN_HAI.pdf">
+            Tải CV
+            <i data-lucide="download" style="width: 18px; height: 18px;"></i>
+          </a>
+          <a href="#contact" class="btn-secondary">Liên hệ</a>
+        </div>
+      </div>
+      
+      <div class="hero-visual reveal">
+        <div class="avatar-wrapper">
+          <div class="avatar-container">
+            <img src="assets/avatar.png" alt="Nguyễn Văn Hải" class="avatar-img">
+          </div>
+        </div>
+        <!-- Floating Glassmorphic Badges -->
+        <div class="visual-badge badge-1">
+          <i data-lucide="briefcase"></i>
+          <div class="badge-text">
+            <span>Kinh nghiệm</span>
+            <strong>3+ Năm làm việc</strong>
+          </div>
+        </div>
+        <div class="visual-badge badge-2">
+          <i data-lucide="users"></i>
+          <div class="badge-text">
+            <span>Hệ thống lớn</span>
+            <strong >15.000+ Người dùng</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">GIỚI THIỆU</span>
+        <h2 class="section-title">Hành trình phát triển</h2>
+        <p class="section-desc">Đam mê phát triển giao diện hiện đại và tối ưu trải nghiệm người dùng, luôn hướng tới mục tiêu trở thành Fullstack Developer chuyên nghiệp.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <h3>Frontend Developer chuyên sâu</h3>
+          <p>
+            Tôi có thế mạnh chuyên sâu về phát triển giao diện bằng **React.js**, **Next.js** và **TypeScript**. Tôi có kinh nghiệm thực chiến trong việc tối ưu hóa UI/UX, tái cấu trúc các khối giao diện phức tạp thành các thành phần (reusable components) có thể tái sử dụng hiệu quả.
+          </p>
+          <p>
+            Bên cạnh thế mạnh phát triển Frontend, tôi cũng quen thuộc với các công nghệ Backend như Node.js, Express.js và cơ sở dữ liệu MongoDB, PostgreSQL. Điều này giúp tôi giao tiếp và cộng tác hiệu quả trong đội ngũ liên chức năng (Cross-functional team).
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-num">03+</div>
+              <div class="stat-label">Năm Kinh Nghiệm</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">15k+</div>
+              <div class="stat-label">Users Sử Dụng Hệ Thống</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">30+</div>
+              <div class="stat-label">Đóng Góp UI Components</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-cards reveal">
+          <div class="info-card">
+            <div class="info-icon-wrapper">
+              <i data-lucide="layout"></i>
+            </div>
+            <div>
+              <h4>Phát triển Frontend Chuyên Nghiệp</h4>
+              <p>Thành thạo ReactJS, NextJS, VueJS và xây dựng giao diện tối ưu responsive, hiệu năng cao.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon-wrapper">
+              <i data-lucide="gauge"></i>
+            </div>
+            <div>
+              <h4>Tối ưu hóa UI/UX & Hiệu năng</h4>
+              <p>Tăng tốc độ tải trang NextJS thêm 20-30%, đạt điểm Lighthouse ấn tượng trên 90.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon-wrapper">
+              <i data-lucide="arrow-up-right"></i>
+            </div>
+            <div>
+              <h4>Định hướng Fullstack Developer</h4>
+              <p>Có nền tảng cơ bản về Node.js, Express, cơ sở dữ liệu và liên tục học hỏi mở rộng chuyên môn.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section - NO PERCENTAGE BARS -->
+  <section id="skills" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">KỸ NĂNG</span>
+        <h2 class="section-title">Hộp công cụ công nghệ</h2>
+        <p class="section-desc">Bộ kỹ năng chuyên môn được phân loại rõ ràng và trực quan, tuyệt đối không dùng phần trăm đánh giá cảm tính.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Frontend & Frameworks -->
+        <div class="skills-category reveal">
+          <div class="skills-cat-header">
+            <div class="skills-cat-icon">
+              <i data-lucide="layout"></i>
+            </div>
+            <h3>Front-End</h3>
+          </div>
+          <div class="skills-list">
+            <div class="skill-chip featured">
+              <i data-lucide="atom"></i>
+              <span>ReactJS / NextJs</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="code"></i>
+              <span>JavaScript (ES6+)</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="terminal"></i>
+              <span>TypeScript</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="layers"></i>
+              <span>VueJs (Vue 3+)</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="file-code"></i>
+              <span>HTML5 / CSS3</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="sparkles"></i>
+              <span>jQuery</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- UI Libraries & Tools -->
+        <div class="skills-category reveal" style="transition-delay: 0.1s;">
+          <div class="skills-cat-header">
+            <div class="skills-cat-icon" style="background: rgba(20, 184, 166, 0.1); color: #14b8a6;">
+              <i data-lucide="palette"></i>
+            </div>
+            <h3>Giao diện & Công cụ</h3>
+          </div>
+          <div class="skills-list">
+            <div class="skill-chip featured">
+              <i data-lucide="palette"></i>
+              <span>Tailwind CSS</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="layout-grid"></i>
+              <span>ShadcnUI / Material UI</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="component"></i>
+              <span>Ant Design / Bootstrap</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="git-branch"></i>
+              <span>Git / GitHub / GitLab</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="figma"></i>
+              <span>Figma</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="zap"></i>
+              <span>Vite / Webpack</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- State, Realtime & Backend -->
+        <div class="skills-category reveal" style="transition-delay: 0.2s;">
+          <div class="skills-cat-header">
+            <div class="skills-cat-icon" style="background: rgba(245, 158, 11, 0.1); color: #f59e0b;">
+              <i data-lucide="server"></i>
+            </div>
+            <h3>State & Backend</h3>
+          </div>
+          <div class="skills-list">
+            <div class="skill-chip featured">
+              <i data-lucide="database"></i>
+              <span>Zustand / Redux</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="shuffle"></i>
+              <span>Context API / Recoil</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="activity"></i>
+              <span>WebSocket / Socket.io</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="check-square"></i>
+              <span>React Hook Form / Zod</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="cpu"></i>
+              <span>Node.js / Express.js (Basic)</span>
+            </div>
+            <div class="skill-chip">
+              <i data-lucide="database-backup"></i>
+              <span>MongoDB / PostgreSQL / Odoo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience / Education Timeline Section -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">KINH NGHIỆM</span>
+        <h2 class="section-title">Lịch sử sự nghiệp</h2>
+        <p class="section-desc">Hành trình 3 năm thiết kế và phát triển các sản phẩm công nghệ có tầm ảnh hưởng lớn.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Suganuma Group -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">08/2023 - Hiện Tại</span>
+            <h3>Frontend Developer</h3>
+            <div class="timeline-company">Suganuma Group</div>
+            <p><strong>Dự án: TimeSheet Management System</strong></p>
+            <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 12px;">
+              Công nghệ: TypeScript, Next.js, TailwindCSS, ShadcnUI, Zustand, Zod, Socket.io, Nest.js, MySQL
+            </p>
+            <ul style="list-style-type: none; text-align: left; padding-left: 0; font-size: 14px; color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+              <li>• Xây dựng hệ thống chấm công (check-in/out) thời gian thực sử dụng WebSocket (Socket.io), đồng bộ hóa dữ liệu lập tức giữa các nhóm.</li>
+              <li>• Phát triển bảng phân tích dữ liệu (Analytics Dashboard) biểu đồ động, cung cấp cho HR & Quản lý góc nhìn tổng quan về thời gian làm việc.</li>
+              <li>• Phát triển và tối ưu các tính năng cốt lõi cho hệ thống timesheet phục vụ hơn 100 người dùng thuộc nhiều công ty thành viên.</li>
+              <li>• Thiết kế và đóng gói hơn 20 thành phần giao diện (UI components) tái sử dụng bằng ShadcnUI, tăng năng suất phát triển và tính đồng nhất.</li>
+              <li>• Tối ưu quản lý trạng thái bằng Zustand, giảm 30% mã nguồn boilerplate và tối ưu hiệu năng NextJS giúp tăng tốc tải trang 20–30%.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- MobiFone IT -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">08/2022 - 07/2023</span>
+            <h3>Frontend Developer</h3>
+            <div class="timeline-company">MobiFone IT</div>
+            <p><strong>Dự án: Sổ tay Đảng viên MobiFone</strong></p>
+            <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 12px;">
+              Công nghệ: HTML5, CSS3, JavaScript, jQuery, Bootstrap, Python Odoo, PostgreSQL
+            </p>
+            <ul style="list-style-type: none; text-align: left; padding-left: 0; font-size: 14px; color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+              <li>• Xây dựng và duy trì nền tảng nội bộ quy mô lớn phục vụ hơn 15.000 người dùng đồng thời, đảm bảo hệ thống vận hành ổn định.</li>
+              <li>• Thiết kế hơn 10 thành phần giao diện tái sử dụng, giúp giảm 25% thời gian phát triển các module mới.</li>
+              <li>• Tối ưu hóa tài nguyên ứng dụng, tăng tốc độ tải trang thêm 30% và đạt điểm Lighthouse trên 90.</li>
+              <li>• Tích hợp RESTful API và phát triển các tính năng động cho front-end sử dụng JavaScript và jQuery.</li>
+              <li>• Giải quyết các điểm nghẽn hiệu năng giao diện giúp nâng cao trải nghiệm người dùng trên cả máy tính và thiết bị di động.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- NCC Asian -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">02/2022 - 05/2022</span>
+            <h3>Intern Frontend Developer</h3>
+            <div class="timeline-company">NCC ASIAN</div>
+            <p style="font-size: 14px; color: var(--text-secondary);">
+              Thực tập nghiên cứu phát triển giao diện web, tích hợp công nghệ Frontend hiện đại và làm quen với quy trình phát triển sản phẩm Agile/Scrum.
+            </p>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot" style="border-color: #a855f7;"></div>
+          <div class="timeline-content" style="border-left: 3px solid #a855f7;">
+            <span class="timeline-date" style="color: #a855f7;">2019 - 2023</span>
+            <h3>Cử nhân Kỹ thuật Phần mềm (Chương trình CMU)</h3>
+            <div class="timeline-company">Đại học Duy Tân (DTU)</div>
+            <p style="font-size: 14px; color: var(--text-secondary);">
+              Điểm trung bình GPA: 3.2 / 4.0 | Thành viên tích cực của Google Developer Student Clubs - Đại học Duy Tân (GDSC DTU).
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">SẢN PHẨM</span>
+        <h2 class="section-title">Dự án thực tế</h2>
+        <p class="section-desc">Các sản phẩm tiêu biểu được hiện thực hóa dựa trên nền tảng kỹ thuật vững chắc và tư duy tối ưu sản phẩm.</p>
+      </div>
+
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all">Tất Cả</button>
+        <button class="filter-btn" data-filter="react">NextJS / ReactJS</button>
+        <button class="filter-btn" data-filter="vanilla">HTML5 / JavaScript</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: TimeSheet -->
+        <div class="project-card reveal" data-category="react">
+          <div class="project-image">
+            <img src="assets/project_dashboard.png" alt="TimeSheet Management System" class="project-img">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link-icon" aria-label="Github Repo"><i data-lucide="github"></i></a>
+                <a href="#" class="project-link-icon" aria-label="Live Demo"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">NextJS / ReactJS</div>
+            <h3 class="project-title">TimeSheet Management System</h3>
+            <p class="project-desc">Hệ thống chấm công thời gian thực cho doanh nghiệp tích hợp đồng bộ tức thì qua WebSocket, hiển thị biểu đồ phân tích thời gian làm việc trực quan.</p>
+            <div class="project-tech">
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">TailwindCSS</span>
+              <span class="project-tag">Zustand</span>
+              <span class="project-tag">Socket.io</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Mobifone -->
+        <div class="project-card reveal" data-category="vanilla" style="transition-delay: 0.1s;">
+          <div class="project-image">
+            <img src="assets/project_mobile_app.png" alt="So Tay Dang Vien Mobifone" class="project-img">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link-icon" aria-label="Github Repo"><i data-lucide="github"></i></a>
+                <a href="#" class="project-link-icon" aria-label="Live Demo"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">HTML5 / JavaScript</div>
+            <h3 class="project-title">Sổ Tay Đảng Viên MobiFone</h3>
+            <p class="project-desc">Nền tảng nội bộ quy mô lớn phục vụ 15.000+ người dùng đồng thời, tối ưu hóa asset hiệu năng cao, đạt điểm Lighthouse 90+.</p>
+            <div class="project-tech">
+              <span class="project-tag">HTML5 / CSS3</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">jQuery</span>
+              <span class="project-tag">Bootstrap</span>
+              <span class="project-tag">Odoo Backend</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Donmaru -->
+        <div class="project-card reveal" data-category="react" style="transition-delay: 0.2s;">
+          <div class="project-image">
+            <img src="assets/project_donmaru.png" alt="Donmaru System" class="project-img">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link-icon" aria-label="Github Repo"><i data-lucide="github"></i></a>
+                <a href="#" class="project-link-icon" aria-label="Live Demo"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">NextJS / ReactJS</div>
+            <h3 class="project-title">Donmaru - Quản Lý Chuỗi Cửa Hàng</h3>
+            <p class="project-desc">Hệ thống quản lý chuỗi cửa hàng bán lẻ tích hợp quản lý kho hàng, theo dõi doanh thu thời gian thực, xếp ca làm việc nhân viên và báo cáo doanh số.</p>
+            <div class="project-tech">
+              <span class="project-tag">React.js</span>
+              <span class="project-tag">Redux Toolkit</span>
+              <span class="project-tag">Tailwind CSS</span>
+              <span class="project-tag">Ant Design</span>
+              <span class="project-tag">Chart.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: CarShare -->
+        <div class="project-card reveal" data-category="react" style="transition-delay: 0.3s;">
+          <div class="project-image">
+            <img src="assets/project_carshare.png" alt="CarShare System" class="project-img">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link-icon" aria-label="Github Repo"><i data-lucide="github"></i></a>
+                <a href="#" class="project-link-icon" aria-label="Live Demo"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">NextJS / ReactJS</div>
+            <h3 class="project-title">CarShare - Hệ Thống Bán Xe Ô Tô</h3>
+            <p class="project-desc">Hệ thống phân phối và bán xe ô tô trực tuyến với bộ lọc thuộc tính xe thông minh, so sánh thông số kỹ thuật, đặt lịch lái thử và thanh toán cọc.</p>
+            <div class="project-tech">
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">Tailwind CSS</span>
+              <span class="project-tag">ShadcnUI</span>
+              <span class="project-tag">Framer Motion</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">LIÊN HỆ</span>
+        <h2 class="section-title">Kết nối với tôi</h2>
+        <p class="section-desc">Bạn muốn thảo luận về dự án hay tìm hiểu cơ hội hợp tác? Hãy liên hệ qua các kênh dưới đây hoặc để lại lời nhắn.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-details">
+            <!-- Email -->
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i data-lucide="mail"></i>
+              </div>
+              <div>
+                <h4>Email</h4>
+                <p>hainguyen.061001@gmail.com</p>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i data-lucide="phone"></i>
+              </div>
+              <div>
+                <h4>Số điện thoại</h4>
+                <p>+84 867 405 503</p>
+              </div>
+            </div>
+
+            <!-- Address -->
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div>
+                <h4>Khu vực</h4>
+                <p>Đà Nẵng, Việt Nam</p>
+              </div>
+            </div>
+
+            <!-- Certificate Note -->
+            <div class="contact-item" style="border-color: rgba(168, 85, 247, 0.2);">
+              <div class="contact-icon" style="background: rgba(168, 85, 247, 0.1); color: #a855f7;">
+                <i data-lucide="award"></i>
+              </div>
+              <div>
+                <h4>Chứng chỉ ngoại ngữ</h4>
+                <p>English Certificate - British Council (2023)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div class="social-links">
+            <a href="https://github.com/vanhai0610" target="_blank" class="social-icon" aria-label="GitHub"><i data-lucide="github"></i></a>
+            <a href="https://linkedin.com/in/vanhai0610" target="_blank" class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper reveal">
+          <form id="contact-form">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Họ và tên</label>
+                <input type="text" id="name" class="form-input" placeholder="Nguyễn Văn Hải" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" class="form-input" placeholder="hainguyen.061001@gmail.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject" class="form-label">Tiêu đề</label>
+              <input type="text" id="subject" class="form-input" placeholder="Hợp tác dự án phát triển phần mềm..." required>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Lời nhắn</label>
+              <textarea id="message" class="form-textarea" placeholder="Xin chào Hải, tôi muốn thảo luận..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit-btn">Gửi Lời Nhắn</button>
+            <div id="form-alert" class="form-alert"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <a href="#home" class="footer-logo">
+        VANHAI.DEV<span class="logo-dot"></span>
+      </a>
+      <p class="footer-text">© 2026 Nguyễn Văn Hải. Bản quyền thuộc về tác giả.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll to Top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <script src="app.js"></script>
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+  </script>
+</body>
+</html>
